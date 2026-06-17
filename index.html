@@ -11,7 +11,8 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial, sans-serif;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
@@ -21,8 +22,8 @@ color:#333;
 
 header{
 height:100vh;
-background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
-url('https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=1600&q=80');
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=1600&q=80");
 background-size:cover;
 background-position:center;
 display:flex;
@@ -35,38 +36,35 @@ padding:20px;
 
 .hero h1{
 font-size:70px;
-color:#ffcc00;
+color:#ffd54f;
+margin-bottom:10px;
 }
 
 .hero h2{
-margin-top:15px;
 font-size:32px;
+margin-bottom:15px;
 }
 
 .hero p{
-margin-top:15px;
-font-size:18px;
 max-width:700px;
-}
-
-.btns{
-margin-top:30px;
+line-height:1.7;
 }
 
 .btn{
 display:inline-block;
+margin:10px;
 padding:14px 28px;
-margin:8px;
+border-radius:30px;
 background:#ff9800;
 color:white;
 text-decoration:none;
-border-radius:30px;
 font-weight:bold;
 transition:.3s;
 }
 
 .btn:hover{
-background:#e68900;
+background:#e67e00;
+transform:translateY(-2px);
 }
 
 section{
@@ -76,19 +74,19 @@ padding:70px 10%;
 .section-title{
 text-align:center;
 font-size:40px;
-margin-bottom:40px;
 color:#ff6f00;
+margin-bottom:40px;
 }
 
 .about{
 text-align:center;
-font-size:18px;
 line-height:1.8;
+font-size:18px;
 }
 
-.categories{
+.grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
 gap:20px;
 }
 
@@ -101,12 +99,6 @@ text-align:center;
 font-weight:bold;
 }
 
-.menu{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:20px;
-}
-
 .menu-item{
 background:white;
 padding:18px;
@@ -114,7 +106,7 @@ border-radius:12px;
 box-shadow:0 5px 15px rgba(0,0,0,.1);
 display:flex;
 justify-content:space-between;
-font-size:18px;
+align-items:center;
 }
 
 .best{
@@ -122,33 +114,46 @@ background:#ff6f00;
 color:white;
 }
 
-.best-list{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-}
-
-.best-item{
-background:white;
+.best .card{
 color:#ff6f00;
-padding:20px;
-border-radius:15px;
-text-align:center;
-font-weight:bold;
 }
 
-.why{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
-
-.why-item{
+.why .card{
 background:#e8f5e9;
-padding:20px;
-border-radius:12px;
+}
+
+.order-box{
+background:white;
+padding:30px;
+border-radius:15px;
+max-width:600px;
+margin:auto;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.order-box input,
+.order-box select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.order-btn{
+width:100%;
+padding:14px;
+border:none;
+background:#25D366;
+color:white;
+font-size:18px;
 font-weight:bold;
-text-align:center;
+border-radius:8px;
+cursor:pointer;
+}
+
+.order-btn:hover{
+background:#1ea952;
 }
 
 .contact{
@@ -169,25 +174,39 @@ text-align:center;
 padding:20px;
 }
 
-.whatsapp{
+.whatsapp-float{
 position:fixed;
 right:20px;
 bottom:20px;
 background:#25D366;
 color:white;
+text-decoration:none;
 padding:15px 20px;
 border-radius:50px;
-text-decoration:none;
 font-weight:bold;
 box-shadow:0 5px 15px rgba(0,0,0,.3);
 }
+
+@media(max-width:768px){
+.hero h1{
+font-size:50px;
+}
+
+.hero h2{
+font-size:24px;
+}
+
+.section-title{
+font-size:32px;
+}
+}
 </style>
 </head>
-
 <body>
 
 <header>
 <div class="hero">
+<div>
 <h1>DosaKart</h1>
 <h2>Not Only for Dosa, It's an Experience!</h2>
 
@@ -196,9 +215,10 @@ Freshly prepared dosas, crispy vadas, hot bondas and authentic tiffins
 made with premium ingredients and 100% cold-pressed oil.
 </p>
 
-<div class="btns">
+<br>
+
 <a href="#menu" class="btn">🍽️ View Menu</a>
-<a href="#contact" class="btn">📞 Order Now</a>
+<a href="#order" class="btn">📞 Order Now</a>
 <a href="#about" class="btn">📖 About Us</a>
 </div>
 </div>
@@ -210,21 +230,20 @@ made with premium ingredients and 100% cold-pressed oil.
 <div class="about">
 <p>
 At DosaKart, we serve crispy, delicious, and freshly prepared dosas using
-premium ingredients and 100% cold-pressed oil.
-From classic dosas to signature creations, bonda, vada and other tasty
-tiffins, every dish is made with quality and love.
+premium ingredients and 100% cold-pressed oil. From classic dosas to signature creations,
+bonda, vada and other tasty tiffins, every dish is made with quality and love.
 </p>
 
 <br>
 
-<h3>Taste that brings people together! ❤️</h3>
+<h3>❤️ Taste that brings people together!</h3>
 </div>
 </section>
 
 <section>
 <h2 class="section-title">🍽️ Menu Categories</h2>
 
-<div class="categories">
+<div class="grid">
 <div class="card">Classic Dosas</div>
 <div class="card">Signature Dosas</div>
 <div class="card">Premium Dosas</div>
@@ -241,47 +260,16 @@ tiffins, every dish is made with quality and love.
 <section id="menu">
 <h2 class="section-title">Popular Menu</h2>
 
-<div class="menu">
+<div class="grid">
 
-<div class="menu-item">
-<span>Masala Dosa</span>
-<span>₹40</span>
-</div>
-
-<div class="menu-item">
-<span>Onion Dosa</span>
-<span>₹40</span>
-</div>
-
-<div class="menu-item">
-<span>Benne Dosa</span>
-<span>₹120</span>
-</div>
-
-<div class="menu-item">
-<span>Medu Vada</span>
-<span>₹40</span>
-</div>
-
-<div class="menu-item">
-<span>Bonda</span>
-<span>₹40</span>
-</div>
-
-<div class="menu-item">
-<span>Butter Paneer Cheese Dosa</span>
-<span>₹140</span>
-</div>
-
-<div class="menu-item">
-<span>Chicken Keema Dosa</span>
-<span>₹160</span>
-</div>
-
-<div class="menu-item">
-<span>Egg Protein Dosa</span>
-<span>₹120</span>
-</div>
+<div class="menu-item"><span>Masala Dosa</span><b>₹40</b></div>
+<div class="menu-item"><span>Onion Dosa</span><b>₹40</b></div>
+<div class="menu-item"><span>Benne Dosa</span><b>₹120</b></div>
+<div class="menu-item"><span>Medu Vada</span><b>₹40</b></div>
+<div class="menu-item"><span>Bonda</span><b>₹40</b></div>
+<div class="menu-item"><span>Butter Paneer Cheese Dosa</span><b>₹140</b></div>
+<div class="menu-item"><span>Chicken Keema Dosa</span><b>₹160</b></div>
+<div class="menu-item"><span>Egg Protein Dosa</span><b>₹120</b></div>
 
 </div>
 </section>
@@ -289,29 +277,56 @@ tiffins, every dish is made with quality and love.
 <section class="best">
 <h2 class="section-title" style="color:white;">⭐ Best Sellers</h2>
 
-<div class="best-list">
-<div class="best-item">Benne Dosa</div>
-<div class="best-item">Butter Paneer Cheese Dosa</div>
-<div class="best-item">Chicken Keema Dosa</div>
-<div class="best-item">Ghee Karam Dosa</div>
-<div class="best-item">Egg Protein Dosa</div>
+<div class="grid">
+<div class="card">Benne Dosa</div>
+<div class="card">Butter Paneer Cheese Dosa</div>
+<div class="card">Chicken Keema Dosa</div>
+<div class="card">Ghee Karam Dosa</div>
+<div class="card">Egg Protein Dosa</div>
 </div>
 </section>
 
-<section>
+<section class="why">
 <h2 class="section-title">💚 Why Choose DosaKart?</h2>
 
-<div class="why">
-<div class="why-item">✅ 100% Cold Pressed Oil</div>
-<div class="why-item">✅ Hygienic Preparation</div>
-<div class="why-item">✅ Fresh Ingredients</div>
-<div class="why-item">✅ Affordable Prices</div>
-<div class="why-item">✅ Family Friendly</div>
-<div class="why-item">✅ Authentic Taste</div>
+<div class="grid">
+<div class="card">✅ 100% Cold Pressed Oil</div>
+<div class="card">✅ Hygienic Preparation</div>
+<div class="card">✅ Fresh Ingredients</div>
+<div class="card">✅ Affordable Prices</div>
+<div class="card">✅ Family Friendly</div>
+<div class="card">✅ Authentic Taste</div>
 </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="order">
+<h2 class="section-title">📲 Quick WhatsApp Order</h2>
+
+<div class="order-box">
+
+<input type="text" id="customerName" placeholder="Your Name">
+
+<select id="item">
+<option>Masala Dosa</option>
+<option>Onion Dosa</option>
+<option>Benne Dosa</option>
+<option>Butter Paneer Cheese Dosa</option>
+<option>Chicken Keema Dosa</option>
+<option>Egg Protein Dosa</option>
+<option>Medu Vada</option>
+<option>Bonda</option>
+</select>
+
+<input type="number" id="qty" placeholder="Quantity" value="1" min="1">
+
+<button class="order-btn" onclick="sendOrder()">
+Order on WhatsApp
+</button>
+
+</div>
+</section>
+
+<section class="contact">
 <h2 class="section-title" style="color:white;">📍 Contact Us</h2>
 
 <p>📍 Warangal</p>
@@ -324,11 +339,39 @@ tiffins, every dish is made with quality and love.
 © 2025 DosaKart | All Rights Reserved
 </footer>
 
-<a class="whatsapp"
+<a class="whatsapp-float"
 href="https://wa.me/917989912345"
 target="_blank">
-📱 Order Now
+📱 WhatsApp
 </a>
+
+<script>
+function sendOrder(){
+
+let name = document.getElementById("customerName").value;
+let item = document.getElementById("item").value;
+let qty = document.getElementById("qty").value;
+
+if(name.trim()==""){
+alert("Please enter your name");
+return;
+}
+
+let message =
+"🍽️ DosaKart Order%0A%0A" +
+"👤 Name: " + name + "%0A" +
+"🥘 Item: " + item + "%0A" +
+"🔢 Quantity: " + qty + "%0A%0A" +
+"Please confirm my order.";
+
+let phone = "917989912345";
+
+window.open(
+"https://wa.me/" + phone + "?text=" + message,
+"_blank"
+);
+}
+</script>
 
 </body>
 </html>
