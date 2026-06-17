@@ -1,6 +1,3 @@
-from textwrap import dedent
-
-html = dedent("""\
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,9 +41,5 @@ function calc(){let t=0;document.querySelectorAll('.row').forEach(r=>{let i=r.qu
 function sendOrder(){let n=document.getElementById('customerName').value.trim();if(!n){alert('Please enter your name');return;}let msg='🍽️ DosaKart Order%0A%0A👤 Name: '+encodeURIComponent(n)+'%0A%0A';let total=0;document.querySelectorAll('.row').forEach(r=>{let i=r.querySelector('.food').value,q=parseInt(r.querySelector('.qty').value)||0,s=menu[i]*q;total+=s;msg+=encodeURIComponent(i)+' x '+q+' = ₹'+s+'%0A';});msg+='%0A💰 Total Bill: ₹'+total+'%0A';alert('Redirecting to WhatsApp...');window.open('https://wa.me/919392506858?text='+msg,'_blank');}
 addItem();
 </script>
-</body></html>
-""")
-path="/mnt/data/DosaKart_index_merged.html"
-with open(path,"w",encoding="utf-8") as f:
-    f.write(html)
-print(path)
+</body>
+</html>
