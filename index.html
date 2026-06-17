@@ -1,0 +1,335 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DosaKart - Not Only for Dosa, It's an Experience!</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#fff8f0;
+color:#333;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+color:#ffcc00;
+}
+
+.hero h2{
+margin-top:15px;
+font-size:32px;
+}
+
+.hero p{
+margin-top:15px;
+font-size:18px;
+max-width:700px;
+}
+
+.btns{
+margin-top:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+margin:8px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#e68900;
+}
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#ff6f00;
+}
+
+.about{
+text-align:center;
+font-size:18px;
+line-height:1.8;
+}
+
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+text-align:center;
+font-weight:bold;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.menu-item{
+background:white;
+padding:18px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+display:flex;
+justify-content:space-between;
+font-size:18px;
+}
+
+.best{
+background:#ff6f00;
+color:white;
+}
+
+.best-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.best-item{
+background:white;
+color:#ff6f00;
+padding:20px;
+border-radius:15px;
+text-align:center;
+font-weight:bold;
+}
+
+.why{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.why-item{
+background:#e8f5e9;
+padding:20px;
+border-radius:12px;
+font-weight:bold;
+text-align:center;
+}
+
+.contact{
+background:#222;
+color:white;
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+<h1>DosaKart</h1>
+<h2>Not Only for Dosa, It's an Experience!</h2>
+
+<p>
+Freshly prepared dosas, crispy vadas, hot bondas and authentic tiffins
+made with premium ingredients and 100% cold-pressed oil.
+</p>
+
+<div class="btns">
+<a href="#menu" class="btn">🍽️ View Menu</a>
+<a href="#contact" class="btn">📞 Order Now</a>
+<a href="#about" class="btn">📖 About Us</a>
+</div>
+</div>
+</header>
+
+<section id="about">
+<h2 class="section-title">Welcome to DosaKart</h2>
+
+<div class="about">
+<p>
+At DosaKart, we serve crispy, delicious, and freshly prepared dosas using
+premium ingredients and 100% cold-pressed oil.
+From classic dosas to signature creations, bonda, vada and other tasty
+tiffins, every dish is made with quality and love.
+</p>
+
+<br>
+
+<h3>Taste that brings people together! ❤️</h3>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">🍽️ Menu Categories</h2>
+
+<div class="categories">
+<div class="card">Classic Dosas</div>
+<div class="card">Signature Dosas</div>
+<div class="card">Premium Dosas</div>
+<div class="card">Protein Dosas</div>
+<div class="card">Healthy Dosas</div>
+<div class="card">Non-Veg Dosas</div>
+<div class="card">Idli</div>
+<div class="card">Vada</div>
+<div class="card">Bonda</div>
+<div class="card">Upma</div>
+</div>
+</section>
+
+<section id="menu">
+<h2 class="section-title">Popular Menu</h2>
+
+<div class="menu">
+
+<div class="menu-item">
+<span>Masala Dosa</span>
+<span>₹40</span>
+</div>
+
+<div class="menu-item">
+<span>Onion Dosa</span>
+<span>₹40</span>
+</div>
+
+<div class="menu-item">
+<span>Benne Dosa</span>
+<span>₹120</span>
+</div>
+
+<div class="menu-item">
+<span>Medu Vada</span>
+<span>₹40</span>
+</div>
+
+<div class="menu-item">
+<span>Bonda</span>
+<span>₹40</span>
+</div>
+
+<div class="menu-item">
+<span>Butter Paneer Cheese Dosa</span>
+<span>₹140</span>
+</div>
+
+<div class="menu-item">
+<span>Chicken Keema Dosa</span>
+<span>₹160</span>
+</div>
+
+<div class="menu-item">
+<span>Egg Protein Dosa</span>
+<span>₹120</span>
+</div>
+
+</div>
+</section>
+
+<section class="best">
+<h2 class="section-title" style="color:white;">⭐ Best Sellers</h2>
+
+<div class="best-list">
+<div class="best-item">Benne Dosa</div>
+<div class="best-item">Butter Paneer Cheese Dosa</div>
+<div class="best-item">Chicken Keema Dosa</div>
+<div class="best-item">Ghee Karam Dosa</div>
+<div class="best-item">Egg Protein Dosa</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">💚 Why Choose DosaKart?</h2>
+
+<div class="why">
+<div class="why-item">✅ 100% Cold Pressed Oil</div>
+<div class="why-item">✅ Hygienic Preparation</div>
+<div class="why-item">✅ Fresh Ingredients</div>
+<div class="why-item">✅ Affordable Prices</div>
+<div class="why-item">✅ Family Friendly</div>
+<div class="why-item">✅ Authentic Taste</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title" style="color:white;">📍 Contact Us</h2>
+
+<p>📍 Warangal</p>
+<p>📞 +91 79899 12345</p>
+<p>📷 Instagram: @dosakart_</p>
+<p>🕒 Open Daily</p>
+</section>
+
+<footer>
+© 2025 DosaKart | All Rights Reserved
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/917989912345"
+target="_blank">
+📱 Order Now
+</a>
+
+</body>
+</html>
+```
